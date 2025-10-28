@@ -1,0 +1,89 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:fillViewport="true"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/travelTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-black"
+            android:paddingBottom="24dp"
+            android:shadowColor="#99000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="4"
+            android:text="Wander Whizzy"
+            android:textAlignment="center"
+            android:textColor="@color/gold"
+            android:textSize="45sp"
+            android:textStyle="bold" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="350dp"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/image_border"
+            android:elevation="8dp"
+            android:padding="8dp"> <!-- Border width -->
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/travel_image_desc"
+                android:scaleType="centerCrop"
+                android:src="@drawable/wander_whizzy" />
+        </FrameLayout>
+        <!-- Description -->
+        <TextView
+            android:id="@+id/travelDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:lineSpacingExtra="6dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="40dp"
+            android:shadowColor="#66000000"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="3"
+            android:text="Unlock the World’s Hidden Gems – Where Every Journey Begins with a Spark of Curiosity, Guided by the Wisdom of a Local, and Powered by Your Personal Travel Whiz!"
+            android:textAlignment="center"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp" />
+
+        <!-- Explore Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnExplore"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="24dp"
+            android:backgroundTint="@color/gold"
+            android:elevation="8dp"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.07"
+            android:paddingVertical="16dp"
+            android:text="Explore Now"
+            android:textColor="@color/blue"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:cornerRadius="16dp"
+            app:iconGravity="textStart"
+            app:iconPadding="12dp"
+            app:rippleColor="@color/blue" />
+
+    </LinearLayout>
+</ScrollView>

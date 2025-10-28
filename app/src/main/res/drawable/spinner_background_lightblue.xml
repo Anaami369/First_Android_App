@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Full background light blue -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/sky_blue" />
+        </shape>
+    </item>
+
+    <!-- Arrow background area on right -->
+    <item android:right="8dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/sky_blue" />
+        </shape>
+    </item>
+
+    <!-- Arrow icon on right side -->
+    <item android:right="12dp" android:gravity="right|center_vertical"
+        android:drawable="@drawable/blue_spinner_arrow" />
+</layer-list>

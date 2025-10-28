@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@drawable/bg_gradient">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textViewName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/gold"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Destination Image -->
+        <ImageView
+            android:id="@+id/imageViewPlacePhoto"
+            android:layout_width="match_parent"
+            android:layout_height="350dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Destination Image"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/image_border"
+            android:padding="8dp" /> <!-- padding equals border width to avoid clipping -->
+
+
+        <TextView
+            android:id="@+id/textViewVicinityAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/textViewTypes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/textViewRating"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Notes Field -->
+        <EditText
+            android:id="@+id/editTextUserNotes"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:hint="Add your notes here"
+            android:gravity="top"
+            android:inputType="textMultiLine"
+            android:textColor="@color/white"
+            android:textSize="16dp"
+            android:textStyle="bold"
+            android:textColorHint="#80FFFFFF"
+            android:background="@android:color/transparent"
+            android:layout_marginBottom="0dp"
+            android:paddingTop="10dp"/>
+
+        <!-- White line under EditText -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="@android:color/white"
+            android:layout_marginBottom="8dp" />
+
+
+        <!-- Horizontal container for the two buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <Button
+                android:id="@+id/buttonSaveNotes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Save Notes"
+                android:backgroundTint="@color/sky_blue"
+                android:textColor="@color/blue"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:textStyle="bold"/>
+
+            <Button
+                android:id="@+id/mapsButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Maps"
+                android:backgroundTint="@color/sky_blue"
+                android:textColor="@color/blue"
+                android:layout_weight="1"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/faveButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="+ Faves"
+            android:backgroundTint="@color/sky_blue"
+            android:textColor="@color/blue"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/buttonSecond"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:backgroundTint="@color/sky_blue"
+            android:textColor="@color/blue"
+            android:textStyle="bold"/>
+    </LinearLayout>
+</ScrollView>

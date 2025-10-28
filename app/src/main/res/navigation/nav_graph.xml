@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/HomeFragment">
+
+    <fragment
+        android:id="@+id/HomeFragment"
+        android:name="uk.ac.aston.cs3mdd.final_1.HomeFragment"
+        android:label="@string/first_fragment_label"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_HomeFragment_to_ExploreFragment"
+            app:destination="@id/ExploreFragment" />
+        <action
+            android:id="@+id/action_HomeFragment_to_FavouriteFragment"
+            app:destination="@id/FavouriteFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/ExploreFragment"
+        android:name="uk.ac.aston.cs3mdd.final_1.ExploreFragment"
+        android:label="@string/second_fragment_label"
+        tools:layout="@layout/fragment_explore">
+        <action
+            android:id="@+id/action_ExploreFragment_to_FavouriteFragment"
+            app:destination="@id/FavouriteFragment" />
+        <action
+            android:id="@+id/action_ExploreFragment_to_HomeFragment"
+            app:destination="@id/HomeFragment" />
+        <action
+            android:id="@+id/action_ExploreFragment_to_exploreDetailsFragment"
+            app:destination="@id/exploreDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/FavouriteFragment"
+        android:name="uk.ac.aston.cs3mdd.final_1.FavouriteFragment"
+        android:label="fragment_alert"
+        tools:layout="@layout/fragment_favourite" >
+        <action
+            android:id="@+id/action_FavouriteFragment_to_ExploreFragment"
+            app:destination="@id/ExploreFragment" />
+        <action
+            android:id="@+id/action_FavouriteFragment_to_HomeFragment"
+            app:destination="@id/HomeFragment" />
+        <action
+            android:id="@+id/action_FavouriteFragment_to_exploreDetailsFragment"
+            app:destination="@id/exploreDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/exploreDetailsFragment"
+        android:name="uk.ac.aston.cs3mdd.final_1.ExploreDetailsFragment"
+        android:label="fragment_explore_details"
+        tools:layout="@layout/fragment_explore_details" >
+        <action
+            android:id="@+id/action_exploreDetailsFragment_to_ExploreFragment"
+            app:destination="@id/ExploreFragment" />
+        <!-- Arguments can be defined here if you want to pass them -->
+        <argument
+            android:name="placeLat"
+            app:argType="float"
+            android:defaultValue="0.0" />
+        <argument
+            android:name="placeLng"
+            app:argType="float"
+            android:defaultValue="0.0" />
+        <action
+            android:id="@+id/action_exploreDetailsFragment_to_mapScreen"
+            app:destination="@id/mapScreen" />
+    </fragment>
+    <fragment
+        android:id="@+id/mapScreen"
+        android:name="uk.ac.aston.cs3mdd.final_1.MapScreen"
+        android:label="fragment_map_screen"
+        tools:layout="@layout/fragment_map_screen" >
+        <action
+            android:id="@+id/action_mapScreen_to_exploreDetailsFragment"
+            app:destination="@id/exploreDetailsFragment" />
+    </fragment>
+</navigation>

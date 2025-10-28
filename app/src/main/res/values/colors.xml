@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="deep_blue">#003366</color>
+    <color name="deep_blue_dark">#002244</color>
+    <color name="coral">#FF6F61</color>
+    <color name="turquoise">#40E0D0</color>
+    <color name="light_gray">#F0F0F0</color>
+    <color name="gold">#d4af37</color>
+    <color name="sky_blue">#a9c7ee</color>
+    <color name="blue">#151B54</color>
+
+    <color name="dark_background">#151B54</color> <!-- Blue -->
+    <color name="dark_text">#FFFFFFFF</color>       <!-- White -->
+    <color name="dark_button_bg">#a9c7ee</color>  <!-- Sky Blue -->
+    <color name="dark_button_text">#151B54</color> <!-- Dark Blue -->
+
+    <color name="light_background">#a9c7ee</color> <!-- Sky Blue -->
+    <color name="light_text">#FF000000</color>       <!-- Black -->
+    <color name="light_button_bg">#151B54</color>  <!-- Blue -->
+    <color name="light_button_text">#a9c7ee</color> <!-- Sky Blue -->
+
+</resources>

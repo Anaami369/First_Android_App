@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Application Theme -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/deep_blue</item>
+        <item name="colorPrimaryDark">@color/deep_blue_dark</item>
+        <item name="colorAccent">@color/coral</item>
+        <item name="android:colorBackground">@color/light_gray</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <!-- Style for Buttons -->
+    <style name="ButtonStyle">
+        <item name="android:background">@color/gold</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Style for Icons -->
+    <style name="IconBackground">
+        <item name="android:background">@color/light_gray</item>
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:layout_gravity">center</item>
+    </style>
+
+<!-- Style for spinner -->
+    <style name="SpinnerThemeGold" parent="ThemeOverlay.AppCompat.Light">
+        <item name="colorControlNormal">@color/sky_blue</item>
+        <item name="android:textColor">@color/blue</item>
+        <item name="android:popupBackground">@color/sky_blue</item>
+    </style>
+
+</resources>
