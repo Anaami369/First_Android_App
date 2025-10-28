@@ -126,6 +126,7 @@ public class MapScreen extends Fragment implements OnMapReadyCallback {
                 "&destination=" + destination.latitude + "," + destination.longitude +
                 "&key=" + API_KEY;
 
+
         JsonObjectRequest request = new JsonObjectRequest(Request.Method.GET, url, null,
                 response -> {
                     try {
